@@ -7,4 +7,4 @@ Overview of Translations within Open-App-Builder [here](https://open-app-builder
 * Translate strings in Crowdin. [Crowdin Project](https://idems.crowdin.com/u/projects/3/l/ar). See `PLH-Digital-Content/main/translations/Dayem App/en`
 * This will create a new PR in the central [translations repo](https://github.com/IDEMSInternational/plh-digital-content) 
 * Once PR is merged, run action to pull translated string back to content repo [here](https://github.com/ParentingForLifelongHealth/plh-kids-app-kw-content/actions/workflows/translations_down.yml)
-* Pr will be created within this content repo with translations of all strings
+* PR will be created within this content repo with translations of all strings
