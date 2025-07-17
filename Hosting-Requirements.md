@@ -30,7 +30,7 @@ GlitchTip can be set up on the cloud or on-premises and is open-source. This is 
 ## Data Analytics (Optional)
 ### Metabase 
 
-Metabase can be set up on the cloud or on-premises and is open-source. This is why it is the preferred option for data analytics, although other data analytics providers can be used. Please refer to the official [Metabase documentation](https://www.metabase.com/) for how this can be set up. We provide an on-premises set-up packaged within [Open App Builder API](#open-app-builder-api)
+Metabase can be set up on the cloud or on-premises and is open-source. This is why it is the preferred option for data analytics, although other data analytics providers can be used. Please refer to the official [Metabase documentation](https://www.metabase.com/) for how this can be set up. We provide an on-premises set-up packaged within [Open App Builder API](#open-app-builder-api).
 
 
 
