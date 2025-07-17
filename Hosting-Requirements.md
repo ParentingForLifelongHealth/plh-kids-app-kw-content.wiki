@@ -3,7 +3,7 @@
 See [Running Apps Diagram](https://open-app-builder.com/system/diagrams/) for an overview. 
 
 ## Open App Builder API
-We provide a Docker image with PostgresDB, [Matomo](#matomo), [Metabase](#metabase), and all other required components to run the API. For instructions on how to install, please see [README](https://github.com/IDEMSInternational/open-app-builder/tree/master/packages/server)
+We provide a Docker image with PostgresDB, [Matomo](#matomo), [Metabase](#metabase), and all other required components to run the API. For instructions on how to install, please see [README](https://github.com/IDEMSInternational/open-app-builder/tree/master/packages/server).
 
 
 ## Authentication
