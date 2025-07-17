@@ -22,7 +22,7 @@ Matomo Analytics can be set up on the cloud or on-premises and provides 100% own
 
 
 ## Error Tracking (Optional)
-### Glitch Tip 
+### GlitchTip 
 
 GlitchTip can be set up on the cloud or on-premises and is open-source. This is why it is the preferred option for error tracking, although other error tracking providers can be used. Please refer to the official [GlitchTip documentation](https://glitchtip.com/) for how this can be set up.
 
