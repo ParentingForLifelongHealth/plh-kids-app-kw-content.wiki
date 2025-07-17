@@ -9,7 +9,7 @@ We provide a Docker image with PostgresDB, [Matomo](#matomo), [Metabase](#metaba
 ## Authentication
 Authentication will need to be set up so users can log in.
 ### Firebase (Preferred/Current)
-A [Firebase](https://firebase.google.com/) project must be set up with both Google and Apple being enabled as [Sign-in methods](https://firebase.google.com/docs/auth). Once this is set up, details of this account will need to be added to GitHub secrets and the config.env file as described [here](https://open-app-builder.com/authors/actions/).
+A [Firebase](https://firebase.google.com/) project must be set up with both Google and Apple being enabled as [Sign-in methods](https://firebase.google.com/docs/auth). Once this is set up, details of this account will need to be added to GitHub secrets and the `config.env` file as described [here](https://open-app-builder.com/authors/actions/).
 
 ### SupaBase (open source on-premises options)
 We offer [SupaBase](https://supabase.com/) as an open-source on-premises alternative for authentication. For details of this, along with the Docker image, see [here](https://github.com/IDEMSInternational/open-app-builder-server).
